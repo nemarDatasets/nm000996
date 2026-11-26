@@ -1,0 +1,12 @@
+{
+  "id": "osf_dhqb3",
+  "cid": "osf:dhqb3",
+  "format": "nirs",
+  "n_selected": 1,
+  "n_ok": 1,
+  "n_fail": 0,
+  "subjects": 1,
+  "hours": 0.277,
+  "rt_all": true,
+  "converter_commit": "4efc8a880f"
+}

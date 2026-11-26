@@ -1,0 +1,55 @@
+# An fNIRS dataset on prefrontal cortical activation and behavioral performance during Stroop task before and after acute VR-integrated cycling in healthy young adults
+
+NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+This study investigates the impact of virtual reality (VR) cycling exercise intervention on cerebral oxygenation, collecting physiological and functional near-infrared spectroscopy (fNIRS) data. The dataset includes pretest and posttest performance in the Stroop behavioral task, raw fNIRS signals, [...]
+
+## Source
+
+- Repository: osf (osf:dhqb3)
+- Dataset DOI: https://doi.org/10.17605/osf.io/dhqb3
+- URL: https://osf.io/dhqb3
+- Creators (repository metadata): Jingjing Li
+- Publication year: 2026
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+## Contents of this copy
+
+- Recordings converted: 1 of 1 selected (nirs files in the release); subjects: 1; total duration: 0.277 h.
+- fNIRS recording files found by the census, by format: {'nirs': 1, 'nirx': 1}. Only the nirs files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'m': 596, 'mat': 173, 'csv': 126, 'fig': 49, 'xml': 34, 'p': 21, 'jpg': 20, 'edat3': 16, 'png': 10, '': 10, 'xlsx': 8, 'bmp': 8, 'docx': 5, 'pdf': 5, 'nii': 4, 'tif': 3, 'xls': 3, 'gitignore': 2, 'gitattributes': 1, 'm~': 1, 'py': 1, 'prj': 1, 'class': 1, 'java': 1, '200802': 1, 'html': 1, 'wl1': 1, 'wl2': 1, 'edge': 1, 'node': 1, 'ebs3': 1, 'wndpos': 1, 'xsl': 1, 'es3': 1}. They stay available from the source repository.
+- Tasks (BIDS task labels): unknown.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 760; 850.
+- Signal type (census): raw CW intensity (Homer .nirs d); raw CW intensity (NIRx .wl1/.wl2).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 40}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 1 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
+
+## Conversion
+
+- Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 1 of 1 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted; procResult (processed output) in the source is not converted.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
+- Census position class: (e) none.
+
+## Events
+
+- 20 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Condition labels found by the census: 1; 2; 3; 4.
+
+## Known gaps
+
+- no associated paper identified.
+
