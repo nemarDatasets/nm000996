@@ -1,2 +1,8 @@
-1.0.0 2026-11-26
+1.0.0 2026-11-28
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
+
+2.0.0 2026-11-28
+  - Replaced the content. The first NEMAR copy held one recording, which was the example file of the analysis toolbox in the source code/ folder and not study data.
+  - Now: the 81 Shimadzu LABNIRS text exports of the study (source_fNIRS_data/raw_fNIRS of https://doi.org/10.17605/OSF.IO/DHQB3), written as SNIRF with values and time stamps unchanged; HbO/HbR in /nirs/data1, HbT in /nirs/data2; triggers of the Task column in events.tsv; source/detector pairs from the export header; header name, ID and date fields not copied.
+  - Typed as a BIDS derivative: the exports hold haemoglobin values computed by the device software.
+  - Not included: duplicate files, and three session recordings that are missing at the source (see README).

@@ -1,5 +1,21 @@
 {
-  "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+  "group": {
+    "Description": "Experimental group (folder of the source release)",
+    "Levels": {
+      "control": "no-intervention control group, 20 min of quiet sitting",
+      "traditional_cycling": "20 min of moderate-intensity cycling on a conventional stationary bike",
+      "vr_cycling": "20 min of moderate-intensity cycling with an immersive VR scene"
+    }
+  },
+  "sex": {
+    "Description": "Sex as given in the source participant table",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "age": {
+    "Description": "Age as given in the source participant table",
+    "Units": "year"
   }
 }

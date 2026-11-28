@@ -1,34 +1,34 @@
 {
   "Name": "An fNIRS dataset on prefrontal cortical activation and behavioral performance during Stroop task before and after acute VR-integrated cycling in healthy young adults",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
+  "Version": "1.0.0",
   "Authors": [
     "Jingjing Li"
   ],
-  "ReferencesAndLinks": [
-    "https://doi.org/10.17605/osf.io/dhqb3",
-    "https://osf.io/dhqb3",
-    "https://osf.io/dhqb3/",
-    "https://doi.org/10.1038/s41597-026-08608-y"
+  "EthicsApprovals": [
+    "The study was approved by the Ethics Committee of Chengdu Sport University (Approval No. 53) and conducted in accordance with the Declaration of Helsinki. All participants provided written informed consent to participate in the study and to the public sharing of their anonymized data for research purposes. (https://doi.org/10.1038/s41597-026-08608-y)"
   ],
-  "GeneratedBy": [
-    {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "4efc8a880f",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR BIDS release"
-    }
+  "ReferencesAndLinks": [
+    "https://osf.io/dhqb3",
+    "https://doi.org/10.1038/s41597-026-08608-y"
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17605/osf.io/dhqb3",
-      "URL": "https://osf.io/dhqb3"
+      "URL": "https://osf.io/dhqb3",
+      "DOI": "doi:10.17605/osf.io/dhqb3"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.0",
-  "EthicsApprovals": [
-    "The study was approved by the Ethics Committee of Chengdu Sport University (Approval No. 53) and conducted in accordance with the Declaration of Helsinki. All participants provided written informed consent to participate in the study and to the public sharing of their anonymized data for research purposes. (oa_pdf:https://www.nature.com/articles/s41597-026-08608-y_reference.pdf (doi:10.1038/s41597-026-08608-y))"
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "GeneratedBy": [
+    {
+      "Name": "Shimadzu LABNIRS software (text export)",
+      "Description": "The release holds the LABNIRS text export of each session. The file headers state 'Data Type Hb', 'Smoothed Type None' and 'Baseline Method None': oxy-, deoxy- and total-haemoglobin values computed by the device software from the light measured at 780, 805 and 830 nm, without smoothing or baseline correction by the software."
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "Format conversion of the text exports to SNIRF/BIDS without changing values or time stamps; HbT moved to a second SNIRF data block."
+    }
   ]
 }

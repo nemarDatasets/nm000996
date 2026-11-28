@@ -1,0 +1,19 @@
+{
+  "onset": {
+    "Description": "Time of the trigger code in the Task column of the Shimadzu export, relative to the first sample",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Not given by the source (the trigger marks the stimulus onset); n/a"
+  },
+  "trial_type": {
+    "Description": "Stroop condition. Derived from the trigger code: in the E-Prime logs of the release, code 1 goes with stimulus pictures 1.bmp to 4.bmp and code 2 with 5.bmp to 8.bmp; the pictures of code 1 show a colour word in its own colour, those of code 2 in another colour (metadata/event_codes at the source).",
+    "Levels": {
+      "congruent": "trigger code 1",
+      "incongruent": "trigger code 2"
+    }
+  },
+  "value": {
+    "Description": "Trigger code as stored in the Task column"
+  }
+}
