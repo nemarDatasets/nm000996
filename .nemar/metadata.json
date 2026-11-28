@@ -1,9 +1,37 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "An fNIRS dataset on prefrontal cortical activation and behavioral performance during Stroop task before and after acute VR-integrated cycling in healthy young adults",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 42 healthy university students performing a colour-word Stroop task before and after 20 minutes of VR-integrated cycling, conventional cycling, or quiet sitting (14 participants per group). The BIDS copy contains 81 recordings of oxy-, deoxy- and total-haemoglobin values from 22 channels over bilateral prefrontal cortex, with Stroop congruent/incongruent trial events. It supports research on acute exercise effects on prefrontal activation and executive function.",
+  "methods_description": "Recordings were made with a Shimadzu LABNIRS system (780, 805 and 830 nm) using a 2 x 8 optode arrangement with 8 emitters and 8 detectors, 22 channels, 3.0 cm inter-optode distance, and the cap placed according to the 10-20 system over the prefrontal cortex. Each session recorded a 32-trial Stroop task before and after the intervention. Haemoglobin values computed by the device software were converted from text exports to SNIRF/BIDS without changing values or timestamps.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Jingjing Li": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Stroop task"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
+      "term": "acute exercise"
+    },
+    {
+      "term": "cycling"
+    },
+    {
+      "term": "executive function"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/dhqb3",
@@ -26,16 +54,13 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "An fNIRS dataset on prefrontal cortical activation and behavioral performance during Stroop task before and after acute VR-integrated cycling in healthy young adults",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "2.55 MB (2 files)"
+    "185 MB (83 files)"
   ],
   "formats": [
     ".json",
@@ -43,30 +68,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortical activation and Stroop task behavioral performance in healthy young adults, collected before and after an acute bout of VR-integrated cycling. It was designed to examine the effect of virtual reality cycling exercise on cerebral oxygenation. This copy is a BIDS-NIRS (SNIRF) conversion of the original public release, containing one converted recording of raw continuous-wave intensity from an NIRx device at 760 and 850 nm.",
-  "methods_description": "fNIRS data were acquired with an NIRx system at two wavelengths (760 and 850 nm) during a Stroop task performed before and after acute VR-integrated cycling. Raw continuous-wave intensity recordings were converted from Homer .nirs files to SNIRF 1.1 without filtering, resampling, or rescaling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Stroop task"
-    },
-    {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "virtual reality"
-    },
-    {
-      "term": "acute exercise"
-    },
-    {
-      "term": "cycling"
-    },
-    {
-      "term": "cerebral oxygenation"
-    }
-  ],
-  "source_hash": "a6e41cf311b8b43acf7e19cebf7e1230b0a5d36a4209f44db25e03e2e176ca08"
+  "source_hash": "7526c922d3c331cbb9ece380e341f97da8b5cc75a7cca1a76492dd8b51914c01"
 }
