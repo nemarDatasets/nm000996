@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An fNIRS dataset on prefrontal cortical activation and behavioral performance during Stroop task before and after acute VR-integrated cycling in healthy young adults",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 42 healthy university students performing a colour-word Stroop task before and after 20 minutes of VR-integrated cycling, conventional cycling, or quiet sitting (14 participants per group). The BIDS copy contains 81 recordings of oxy-, deoxy- and total-haemoglobin values from 22 prefrontal channels, with congruent and incongruent trial events. It is a BIDS conversion of the OSF release and is typed as a derivative because the values were computed by the device software.",
-  "methods_description": "Recordings were made with a Shimadzu LABNIRS system at 780, 805 and 830 nm, using a 2 x 8 optode arrangement (8 emitters, 8 detectors, 22 channels, 3.0 cm inter-optode distance) over the bilateral prefrontal cortex, placed according to the 10-20 system. Participants completed a Stroop task with 32 trials per session before and after the intervention.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 42 healthy university students performing a colour-word Stroop task before and after 20 minutes of VR-integrated cycling, conventional cycling, or quiet sitting (14 participants per group). The BIDS copy contains oxy-, deoxy- and total-haemoglobin values for 22 prefrontal channels, with Stroop trial triggers for congruent and incongruent conditions. It supports analysis of acute exercise effects on prefrontal activation and inhibitory control performance.",
+  "methods_description": "Recordings were made with a Shimadzu LABNIRS system (780, 805 and 830 nm) using a 2 x 8 optode arrangement (8 emitters, 8 detectors, 22 channels, 3.0 cm inter-optode distance) placed over bilateral prefrontal cortex according to the 10-20 system. Haemoglobin values were computed by the device software and exported as text, then converted to SNIRF/BIDS. Each session comprised 32 Stroop trials.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,9 +17,7 @@
       "term": "Stroop task"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
       "term": "virtual reality"
@@ -66,9 +64,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "697620012a93911c1d6bf418fcd011827509f161c3a1f87ba8b4e09a5fe1fc98"
+  "source_hash": "cc9812c83d29bafef5727f4b2abfdb65a3accc3177c054fb2ad73a53281ad660"
 }
